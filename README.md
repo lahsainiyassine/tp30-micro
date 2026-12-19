@@ -12,8 +12,14 @@
    - Pipeline `Jenkinsfile` : Clone → Build (`mvn clean install`) → `docker build` → `docker run -d -p 8585:8282`.
    - Vérification sur `http://localhost:8585/`.
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test (POV-JAVA)`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - tp30-micro](screenshots/execution.png)
+### 1. Application `POV-JAVA` active sur le port `8282`
+![Application `POV-JAVA` active sur le port `8282`](screenshots/01-pos-app-live.png)
+
+### 2. Pipeline `Jenkinsfile` & `Dockerfile` `POV-JAVA`
+![Pipeline `Jenkinsfile` & `Dockerfile` `POV-JAVA`](screenshots/02-jenkinsfile-et-dockerfile.png)
+
+### 3. Tests d'intégration de tous les microservices (`mvnw test`)
+![Tests d'intégration de tous les microservices (`mvnw test`)](screenshots/03-tests-maven.png)
