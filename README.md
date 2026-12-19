@@ -11,3 +11,9 @@
 3. **Déploiement :**
    - Pipeline `Jenkinsfile` : Clone → Build (`mvn clean install`) → `docker build` → `docker run -d -p 8585:8282`.
    - Vérification sur `http://localhost:8585/`.
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test (POV-JAVA)`
+
+![Capture d'exécution - tp30-micro](screenshots/execution.png)
